@@ -39,7 +39,7 @@
         <Key android:codes="58" android:keyLabel=":" />
         <Key android:codes="59" android:keyLabel=";" />
         <Key android:codes="33" android:keyLabel="!" />
-        <Key android:codes="63" android:keyLabel="&#63;" />
+        <Key android:codes="63" android:keyLabel="@string/label_qmark" />
         <Key android:codes="-5" android:keyLabel="⌫" android:keyWidth="15%p" />
     </Row>
     <Row android:rowEdgeFlags="bottom">
