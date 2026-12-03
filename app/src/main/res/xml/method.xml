@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- android:settingsActivity = halaman yang dibuka saat user mengetuk
+     nama Wishtap di Pengaturan Android > Bahasa & input > Keyboard di layar -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.james.wishtap.SettingsActivity">
+    <subtype
+        android:label="Indonesia"
+        android:imeSubtypeLocale="id"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="English"
+        android:imeSubtypeLocale="en"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="العربية"
+        android:imeSubtypeLocale="ar"
+        android:imeSubtypeMode="keyboard" />
+</input-method>

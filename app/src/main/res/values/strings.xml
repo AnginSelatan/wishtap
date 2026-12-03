@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wishtap</string>
+    <string name="settings_title">Pengaturan Wishtap</string>
+    <string name="autotext_title">Edit Auto-Text</string>
+</resources>

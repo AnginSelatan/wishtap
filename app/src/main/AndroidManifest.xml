@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Wishtap">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Halaman pengaturan. exported=true supaya bisa dibuka
+             dari Pengaturan Android (lewat settingsActivity di method.xml),
+             bukan hanya dari dalam aplikasi. -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="true"
+            android:label="Pengaturan Wishtap" />
+
+        <activity
+            android:name=".AutoTextActivity"
+            android:exported="false"
+            android:label="Edit Auto-Text" />
+
+        <!-- InputMethodService: ini yang membuat aplikasi ini dikenali sebagai keyboard -->
+        <service
+            android:name=".WishtapIME"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+    </application>
+</manifest>

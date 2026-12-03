@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Wishtap" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#FF6B00</item>
+        <item name="colorPrimaryDark">#E65C00</item>
+        <item name="colorAccent">#FF6B00</item>
+    </style>
+</resources>

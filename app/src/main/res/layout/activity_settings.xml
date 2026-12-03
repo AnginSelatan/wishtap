@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan Wishtap"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Semua tersimpan di HP, tanpa akun dan tanpa server."
+            android:textSize="14sp" />
+
+        <Switch
+            android:id="@+id/sw_sound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Suara ketik" />
+
+        <Switch
+            android:id="@+id/sw_vibrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Getar saat ketik" />
+
+        <Switch
+            android:id="@+id/sw_number_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Tampilkan baris angka" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Tema"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rg_theme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rb_mochi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mochi" />
+
+            <RadioButton
+                android:id="@+id/rb_sakura"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sakura Blush" />
+
+            <RadioButton
+                android:id="@+id/rb_ocean"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ocean Breeze" />
+
+            <RadioButton
+                android:id="@+id/rb_matcha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matcha" />
+
+            <RadioButton
+                android:id="@+id/rb_midnight"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Midnight" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Kembali" />
+
+    </LinearLayout>
+</ScrollView>

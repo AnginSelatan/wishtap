@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout huruf Arab. Layout referensi; WishtapIME membangun tombol secara programmatic.
+     Kode khusus: SYM=-2, MIC=-13, SPACE=32, BACK=-5, ENTER=-4.
+     "لا" memakai kode huruf ل (1604); IME menanganinya sebagai ligatur. -->
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:horizontalGap="4dp"
+    android:keyHeight="60dp"
+    android:keyWidth="10%p"
+    android:verticalGap="4dp">
+
+    <Row>
+        <Key android:codes="1590" android:keyLabel="ض" android:keyWidth="8%p" />
+        <Key android:codes="1589" android:keyLabel="ص" android:keyWidth="8%p" />
+        <Key android:codes="1579" android:keyLabel="ث" android:keyWidth="8%p" />
+        <Key android:codes="1602" android:keyLabel="ق" android:keyWidth="8%p" />
+        <Key android:codes="1601" android:keyLabel="ف" android:keyWidth="8%p" />
+        <Key android:codes="1594" android:keyLabel="غ" android:keyWidth="8%p" />
+        <Key android:codes="1593" android:keyLabel="ع" android:keyWidth="8%p" />
+        <Key android:codes="1607" android:keyLabel="ه" android:keyWidth="8%p" />
+        <Key android:codes="1582" android:keyLabel="خ" android:keyWidth="8%p" />
+        <Key android:codes="1581" android:keyLabel="ح" android:keyWidth="8%p" />
+        <Key android:codes="1580" android:keyLabel="ج" android:keyWidth="8%p" />
+        <Key android:codes="1583" android:keyLabel="د" android:keyWidth="8%p" />
+    </Row>
+    <Row>
+        <Key android:codes="1588" android:keyLabel="ش" android:keyWidth="9%p" />
+        <Key android:codes="1587" android:keyLabel="س" android:keyWidth="9%p" />
+        <Key android:codes="1610" android:keyLabel="ي" android:keyWidth="9%p" />
+        <Key android:codes="1576" android:keyLabel="ب" android:keyWidth="9%p" />
+        <Key android:codes="1604" android:keyLabel="ل" android:keyWidth="9%p" />
+        <Key android:codes="1575" android:keyLabel="ا" android:keyWidth="9%p" />
+        <Key android:codes="1578" android:keyLabel="ت" android:keyWidth="9%p" />
+        <Key android:codes="1606" android:keyLabel="ن" android:keyWidth="9%p" />
+        <Key android:codes="1605" android:keyLabel="م" android:keyWidth="9%p" />
+        <Key android:codes="1603" android:keyLabel="ك" android:keyWidth="9%p" />
+        <Key android:codes="1591" android:keyLabel="ط" android:keyWidth="9%p" />
+    </Row>
+    <Row>
+        <Key android:codes="1574" android:keyLabel="ئ" android:keyWidth="9%p" />
+        <Key android:codes="1569" android:keyLabel="ء" android:keyWidth="9%p" />
+        <Key android:codes="1572" android:keyLabel="ؤ" android:keyWidth="9%p" />
+        <Key android:codes="1585" android:keyLabel="ر" android:keyWidth="9%p" />
+        <Key android:codes="1604" android:keyLabel="لا" android:keyWidth="9%p" />
+        <Key android:codes="1609" android:keyLabel="ى" android:keyWidth="9%p" />
+        <Key android:codes="1577" android:keyLabel="ة" android:keyWidth="9%p" />
+        <Key android:codes="1608" android:keyLabel="و" android:keyWidth="9%p" />
+        <Key android:codes="1586" android:keyLabel="ز" android:keyWidth="9%p" />
+        <Key android:codes="1592" android:keyLabel="ظ" android:keyWidth="9%p" />
+        <Key android:codes="-5" android:keyLabel="⌫" android:keyWidth="9%p" />
+    </Row>
+    <Row android:rowEdgeFlags="bottom">
+        <Key android:codes="-2" android:keyLabel="?123" android:keyWidth="15%p" />
+        <Key android:codes="1548" android:keyLabel="،" android:keyWidth="10%p" />
+        <Key android:codes="-13" android:keyLabel="🎙" android:keyWidth="10%p" />
+        <Key android:codes="32" android:keyLabel="SPASI" android:keyWidth="40%p" />
+        <Key android:codes="46" android:keyLabel="." android:keyWidth="10%p" />
+        <Key android:codes="-4" android:keyLabel="⏎" android:keyWidth="15%p" />
+    </Row>
+</Keyboard>
